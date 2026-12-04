@@ -1,0 +1,8 @@
+{
+  "name": "Railway AI Finder – Logic 6.0",
+  "description": "Indian Railways train seat availability search and deterministic Logic 6.0 ticket-combination discovery dashboard with overnight journey date handling and provider-independent API architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
